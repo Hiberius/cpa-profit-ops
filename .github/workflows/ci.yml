@@ -1,0 +1,19 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.8", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: python3 tests/test_profit.py
+      - name: end to end on the sample data
+        run: |
+          python3 scripts/profit.py rank templates/performance.example.csv \
+            --payouts templates/payouts.example.csv --fx templates/fx.example.csv --by country
+          python3 scripts/profit.py breakeven --payout 17 --margin 0.30
