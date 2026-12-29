@@ -2,7 +2,7 @@ name: CI
 on: [push, pull_request]
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04  # Python 3.8 is not available on newer images
     strategy:
       matrix:
         python-version: ["3.8", "3.12"]
