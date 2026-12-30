@@ -1,4 +1,4 @@
-<p><a href="#install"><picture><source media="(max-width: 767px)" srcset=".github/cover-phone.webp"><img src=".github/cover.webp" width="100%" alt="Did the ads make money? A receipt with spend, revenue and profit next to stacks of coins."></picture></a></p>
+<p><a href="#install"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset=".github/cover-still-phone.webp"><source media="(prefers-reduced-motion: reduce)" srcset=".github/cover-still.webp"><source media="(max-width: 767px)" srcset=".github/cover-phone.webp"><img src=".github/cover.webp" width="100%" alt="Did the ads make money? A receipt with spend, revenue and profit next to stacks of coins."></picture></a></p>
 
 # Did your ads make money? Profit and ROI by country
 
